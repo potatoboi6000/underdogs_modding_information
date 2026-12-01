@@ -24,7 +24,7 @@ warning these forks that i have found are not the best ones out there i do not k
 
 #### 2.1.1 stencil system
 
-all stencils are made up of many full r g or b values (see image)
+all stencils are made up of many full r g or b values (see image) 
 https://imgur.com/a/ePy89AU
 
 #### 2.1.2 bubbles
@@ -70,4 +70,86 @@ this is a tool that lets you extract and compile the fmod .bank files
 i have tested a few things and i will (hopefully) update this GitHub page with a better way to categorize what .bank files hold what sound
 
 i have modified the games sounds before and i might make a mod to do this on someone else's copy of the game
+
+
+
+### 3.tutorial
+
+both of these tutorials need a steam copy of the game
+
+### 3.1 how to replace textures (wip)
+
+for this section you need both UABEA and asset ripper
+
+
+
+**installation**
+
+
+
+UABEA
+
+1. go to the UABEA GitHub https://github.com/nesrak1/UABEA
+2. go to the releases page and install "uabea-windows.zip" from the latest release
+
+3\. extract the zip file and move the files to a place where you will remember
+
+Asset Ripper
+
+1. go to the asset ripper GitHub https://github.com/assetripper/assetripper
+2. go to the releases page and install "AssetRipper\_win\_x64.zip" from the latest release
+
+3\. extract the zip file and move the files to a place where you will remember
+
+
+
+### 3.1.1 asset ripping
+
+1. open the library page for underdogs and open the game directory (cog>manage>browse local files)
+2. open "Underdogs\_Data" and find "data.unity3d" this file contains all of the assets excluding sound
+3. use UABEA to open the data.unity3d file. it will prompt you on if you want to decompress into a file or into ram, decompressing into a file will be easier later on when recompiling.
+
+4\.  create a folder in a separate location and press "export all". select the newly created folder and UABEA will export a large amount of files in that location
+
+5\.  open asset ripper and navigate to the settings page (file > settings). make sure that "image export format" is set to png and click save at the bottom of the page
+
+6\.  use "open folder" (file > open folder) to open the folder that you exported all to earlier
+
+7\.  while asset ripper is loading make a new folder. this folder is the folder that will contain all of the exported assets
+
+8\.  navigate to "export all files" (export > export all files) and select the newly created folder.  once this folder is selected click "export primary content" (underdogs is a large game so depending on how powerful your computer is it might take a while)
+
+9\.  in the folder you extracted the files to there will be a large amount of folders, the folder with the textures is called "Texture2D"
+
+
+
+now that you have your assets ripped you can edit them however you wish. 
+
+
+
+
+
+this tutorial is a work in progress and i will add a section on how to recompress the files into usable textures later
+
+
+
+### 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
