@@ -22,12 +22,12 @@ warning these forks that i have found are not the best ones out there i do not k
 
 ### 2.1 customization system
 
-#### 2.1.1 stencil system
+#### 2.1.1 stencil system 
 
-all stencils are made up of many full r g or b values (see image) 
-https://imgur.com/a/ePy89AU
+after the episode 2 the stencil system has changed so i will have to do more research 
 
-#### 2.1.2 bubbles
+
+#### 2.1.2 bubbles 
 
 all of the different icons for the different colors of bubles in the pimp your mech sections have different texture2d's
 
@@ -123,7 +123,7 @@ Asset Ripper
 
 
 
-now that you have your assets ripped you can edit them however you wish. 
+now that you have your assets ripped you can edit them however you wish.
 
 
 
@@ -134,22 +134,4 @@ this tutorial is a work in progress and i will add a section on how to recompres
 
 
 ### 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
