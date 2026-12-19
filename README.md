@@ -22,12 +22,13 @@ warning these forks that i have found are not the best ones out there i do not k
 
 ### 2.1 customization system
 
-#### 2.1.1 stencil system 
+#### 2.1.1 stencil system
 
-after the episode 2 the stencil system has changed so i will have to do more research 
+after the episode 2 the stencil system has changed so i will have to do more research
 
 
-#### 2.1.2 bubbles 
+
+#### 2.1.2 bubbles
 
 all of the different icons for the different colors of bubles in the pimp your mech sections have different texture2d's
 
@@ -129,7 +130,89 @@ now that you have your assets ripped you can edit them however you wish.
 
 
 
-this tutorial is a work in progress and i will add a section on how to recompress the files into usable textures later
+### 3.1.2 editing and recompressing
+
+
+
+
+
+texture2d's
+
+
+
+we will use the image that i slapped together in libresprite as an example on how to replace a texture2d
+
+
+
+1. find the texture2d you want to replace and copy it to a different directory
+2. edit the texture2d to your liking (if you are using the example sprite, download it from the top of this page (code > download zip))
+3. open the ramdump that we created during the asset exporting process with UABEA and click on the info button
+4. hit ctrl + f to open the search tool, then put in the exact name of the original file (capitalization matters!!!)
+5. make sure that the asset you want to replace is selected then open the plugins menu
+6. use the "edit texture" plugin and near the bottom of the page there should be a row titled "texture" with a button next to it that says "load"
+7. click on load and select the edited image, dont forget to hit save
+8. hit ctrl + s and a window should show up explaining how to properly save
+9. exit the info menu and hit save on the main UABEA window, the window will freeze for a moment however it is normal
+10. now we need to check that the file properly saved before we spend 20-30 minuets recompressing the data.unity3d
+11. repeat steps 3-5 and click export texture to verify that the texture was properly replaced
+12. navigate to the compress menu and then compress the file, make sure to name it "data.unity3d" (this takes a long time)
+13. after it finishes compressing the file rename the original file to something else and put the new files in its place
+
+
+
+note: this is a unstable process and it prob wont work and i made this mostly so that it would be written down somewhere instead of being forgotten
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
